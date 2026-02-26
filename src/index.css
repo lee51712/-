@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-proart-black: #0A0A0A;
+  --color-proart-dark: #121212;
+  --color-proart-gray: #1E1E1E;
+  --color-proart-gold: #C5A059;
+  --color-proart-gold-light: #D4AF37;
+  --color-proart-text: #FFFFFF;
+  --color-proart-muted: #A0A0A0;
+}
+
+@layer base {
+  body {
+    @apply bg-proart-black text-proart-text font-sans;
+  }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
